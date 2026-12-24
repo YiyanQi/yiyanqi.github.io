@@ -43,13 +43,13 @@ Guibin Zhang\*, **Yiyan Qi\***, Ziyang Cheng, Yanwei Yue, Dawei Cheng, Jian Guo
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">KDD 2024</div><img src='images/Conda.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
-[Latent Diffusion-based Data Augmentation for Continuous-Time Dynamic Graph Model](https://papers.nips.cc/paper/8580-fastspeech-fast-robust-and-controllable-text-to-speech.pdf) \\
+[Latent Diffusion-based Data Augmentation for Continuous-Time Dynamic Graph Model](https://arxiv.org/abs/2407.08500) \\
 Yuxing Tian\*, **Yiyan Qi\***, Aiwen Jiang, Qi Huang, Jian Guo
 
 </div>
 </div>
 
-- ``KDD 2024`` [QSketch: An Efficient Sketch for Weighted Cardinality Estimation in Streams](https://arxiv.org/abs/2004.10454), **Yiyan Qi**, Rundong Li, Pinghui Wang, Yufang Sun, Rui Xing
+- ``KDD 2024`` [QSketch: An Efficient Sketch for Weighted Cardinality Estimation in Streams](https://arxiv.org/abs/2406.19143), **Yiyan Qi**, Rundong Li, Pinghui Wang, Yufang Sun, Rui Xing
 
 
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2024</div><img src='images/FreeDyG.png' alt="sym" width="100%"></div></div>
@@ -89,6 +89,6 @@ Weixu Zhang, Yifei Wang, Yuanfeng Song, Victor Junqiu Wei, Yuxing Tian, **Yiyan 
 
 - ``WWW 2020`` [Fast generating a large number of gumbel-max variables](https://arxiv.org/pdf/2002.00413), **Yiyan Qi**, Pinghui Wang, Yuanming Zhang, Junzhou Zhao, Guangjian Tian, Xiaohong Guan
 
-- ``KDD 2019`` [A memory-efficient sketch method for estimating high similarities in streaming sets](https://arxiv.org/pdf/2002.00413), Pinghui Wang, **Yiyan Qi\*\#**, Yuanming Zhang, Qiaozhu Zhai, Chenxu Wang, John CS Lui, Xiaohong Guan
+- ``KDD 2019`` [A memory-efficient sketch method for estimating high similarities in streaming sets](https://doi.org/10.1145/3292500.3330825), Pinghui Wang, **Yiyan Qi\*\#**, Yuanming Zhang, Qiaozhu Zhai, Chenxu Wang, John CS Lui, Xiaohong Guan
 
 - ``VLDB 2018`` [Approximately counting triangles in large graph streams including edge duplicates with a fixed memory usage](https://www.vldb.org/pvldb/vol11/p162-wang.pdf), Pinghui Wang, **Yiyan Qi\*\#**, Yu Sun, Xiangliang Zhang, Jing Tao, Xiaohong Guan
