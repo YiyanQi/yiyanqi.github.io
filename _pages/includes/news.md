@@ -1,4 +1,9 @@
 # 🔥 News
+- *2026.12*: 🎉 Two papers at NeurIPS 2026: [VSearcher](https://arxiv.org/abs/2603.02795) and [FLoRA-Chef](https://ink.library.smu.edu.sg/sis_research/11538/)
+- *2026.10*: 🎉 Two papers in Findings of EMNLP 2026: [NUM2EVENT](https://aclanthology.org/2026.findings-emnlp.1536/) and [STAR](https://aclanthology.org/2026.findings-emnlp.118/)
+- *2026.07*: 🎉 One paper at ICML 2026 ([SDGAD](https://proceedings.mlr.press/v306/tian26h.html)) and one at The Web Conference 2026 ([Financial Wind Tunnel](https://doi.org/10.1145/3774904.3792839))
+- *2026.03*: 🎉 [ReAttn](https://aclanthology.org/2026.findings-eacl.66/) appears in Findings of EACL 2026
+- *2026.02*: 🎉 [Unleashing Expert Opinion From Social Media for Stock Prediction](https://doi.org/10.1109/TKDE.2025.3626439) appears in the February issue of IEEE TKDE
 - *2025.11*: 🎉 Two papers are accepted by AAAI 2026
 - *2025.08*: 🎉 Three papers are accepted by EMNLP 2025
 - *2025.05*: 🎉 Our work [MasRouter](https://arxiv.org/abs/2502.11133) is accepted by ACL 2025 Main
