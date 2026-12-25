@@ -14,6 +14,16 @@ Ruiyang Zhang, Qianguo Sun, Chao Song, **Yiyan Qi**, Zhedong Zheng
 </div>
 </div>
 
+<!-- Illustration source: Figure 3, FLoRA-Chef; indexed at https://lacuna.tiptreesystems.com/work/flora-chef-making-a-good-lora-recipe ; published paper: https://ink.library.smu.edu.sg/sis_research/11538/ -->
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">NeurIPS 2026</div><img src='images/pub-FLoRAChef.png' alt="FLoRA-Chef method overview" title="Figure 3 from FLoRA-Chef (paper figure index)" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+[FLoRA-Chef: Making A Good LoRA Recipe in Federated Generalization](https://ink.library.smu.edu.sg/sis_research/11538/) \\
+Wenwen He, Wenke Huang, **Yiyan Qi**, He Li, Ming Hu, Yi Liu, Guansong Pang\#
+
+</div>
+</div>
+
 <!-- Illustration source: https://aclanthology.org/2026.findings-emnlp.1536.pdf -->
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">EMNLP 2026 Findings</div><img src='images/pub-NUM2EVENT.jpg' alt="NUM2EVENT paper illustration" title="Figure 2 from the paper" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
